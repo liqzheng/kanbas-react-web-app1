@@ -231,11 +231,6 @@ export default function Lab1() {
         Please
         <a id="wd-lipsum" href="https://www.lipsum.com">click here</a>
         to get dummy text<br/>
-
-        Please
-        <a id="wd-lipsum" href="https://github.com/mhx83/kanbas-react-web-app/tree/a1">click here</a>
-        to get to my Github repo<br/>
-            
         </div>
     );
 }

@@ -44,16 +44,6 @@ export default function TOC() {
                     Kanbas
                 </a>
             </li>
-            <li className="nav-item">
-                <a id="wd-k" href="https://github.com/mhx83/kanbas-react-web-app" className="nav-link">
-                    My GitHub
-                </a>
-            </li>
-            <li className="nav-item">
-                <a id="wd-k" href="https://kanbas-node-server-app-mhx.onrender.com" className="nav-link">
-                    Render
-                </a>
-            </li>
         </ul>
     );
 }
